@@ -20,7 +20,9 @@
 
 ## Quem somos
 
-A Villa Master Performance é uma consultoria de estruturação digital. Organizamos a operação de ponta a ponta, da atração de clientes ao acompanhamento de resultados, para que cada decisão seja sustentada por dados e cada processo seja repetível.
+A Villa Master Performance (Villa Master Performance Ltda., CNPJ 63.981.361/0001-86) é uma assessoria de marketing e estruturação digital para clínicas de saúde, estética e odontologia em **Brasília e no Distrito Federal**. Fundada por **Matheus Fidelio** (sócio fundador, comercial) e **Paulo Amorim** (sócio, tecnologia e entrega).
+
+Site oficial: [villamasterperformance.com.br](https://villamasterperformance.com.br/). Não temos relação com outras empresas de nome parecido, como a Villa Performance (villaperformance.com.br).
 
 ## Como atuamos
 
