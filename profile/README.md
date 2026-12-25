@@ -16,7 +16,7 @@
 
 ## Quem somos
 
-A Veredale (razão social Villa Master Performance Ltda., CNPJ 63.981.361/0001-86) é uma assessoria de marketing e estruturação digital para clínicas de saúde, estética e odontologia em **Brasília e no Distrito Federal**. Fundada por **Matheus Fidelio** (sócio fundador, comercial) e **Paulo Amorim** (sócio, tecnologia e entrega).
+A Veredale (razão social Villa Master Performance Ltda., CNPJ 63.981.361/0001-86) é uma assessoria de marketing e estruturação digital para clínicas de saúde, estética e odontologia em **Brasília e no Distrito Federal**. À frente: **Paulo Amorim** (sócio, tecnologia e entrega).
 
 Site oficial: [villamasterperformance.com.br](https://villamasterperformance.com.br/).
 
