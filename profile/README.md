@@ -1,46 +1,32 @@
-<h1 align="center">Veredale</h1>
-
 <p align="center">
-  <strong>Estruturação digital para empresas que pretendem crescer com previsibilidade.</strong><br>
-  Marketing, comercial, CRM, processos e indicadores operando como um único sistema.
+  <img src="https://raw.githubusercontent.com/villa-master/.github/HEAD/profile/banner.png" alt="Veredale: descubra onde sua clínica está perdendo dinheiro" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://villamasterperformance.com.br/">Site</a> &nbsp;·&nbsp;
-  <a href="https://villamasterperformance.com.br/links/">Links</a> &nbsp;·&nbsp;
+  <strong>Assessoria de gestão e crescimento para clínicas de saúde em Brasília, com sistema próprio.</strong>
+</p>
+
+<p align="center">
+  <a href="https://veredale.com/">veredale.com</a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/veredale.br/">Instagram</a> &nbsp;·&nbsp;
-  <a href="https://api.whatsapp.com/send/?phone=5561996786682&text=Ol%C3%A1%21+Gostaria+de+conhecer+a+Veredale.&type=phone_number&app_absent=0">WhatsApp</a>
+  <a href="https://wa.me/5561996786682?text=Ol%C3%A1%21+Quero+o+diagn%C3%B3stico+da+minha+cl%C3%ADnica.">Peça o diagnóstico</a>
 </p>
 
-<br>
+## O que fazemos
 
-## Quem somos
+A clínica perde paciente e dinheiro no meio do caminho e muitas vezes não sabe onde. Acompanhamos esse caminho do primeiro contato até a volta do paciente.
 
-A Veredale (razão social Villa Master Performance Ltda., CNPJ 63.981.361/0001-86) é uma assessoria de marketing e estruturação digital para clínicas de saúde, estética e odontologia em **Brasília e no Distrito Federal**. À frente: **Paulo Amorim** (sócio, tecnologia e entrega).
+| Etapa | O que acompanhamos |
+| --- | --- |
+| **Chega** | de onde veio o contato |
+| **Responde** | quanto tempo leva o primeiro retorno |
+| **Agenda** | quantos contatos viram horário marcado |
+| **Comparece** | presenças e faltas |
+| **Fecha** | orçamentos enviados e aprovados |
+| **Volta** | retornos previstos e realizados |
 
-Site oficial: [villamasterperformance.com.br](https://villamasterperformance.com.br/).
+## Como trabalhamos
 
-## Como atuamos
+Diagnóstico, implantação do sistema, atendimento inicial com inteligência artificial para assuntos administrativos, automações, páginas de venda e acompanhamento com escopo definido em contrato. A gestão de anúncio é contratada à parte.
 
-* **Diagnóstico estratégico**: leitura completa do cenário digital, comercial e operacional.
-* **Presença digital**: sites institucionais, páginas de conversão e experiências sob medida.
-* **Estrutura comercial**: funil, CRM, automações e rotina de vendas.
-* **Inteligência e indicadores**: painéis e métricas para decidir com clareza.
-
-## Tecnologia própria
-
-Desenvolvemos internamente as ferramentas que sustentam nossos projetos.
-
-* **Veredale Leads**: CRM executivo, gestão comercial e automação de WhatsApp.
-* **Veredale Pixel**: rastreamento e análise de dados para várias empresas em uma única plataforma.
-* **Faro Leads**: prospecção B2B com inteligência artificial, aplicativo para Windows. Mais em [faroleads.site](https://www.faroleads.site/).
-
-## Trabalhe com a Veredale
-
-Agende uma consultoria estratégica gratuita e conheça o plano ideal para a sua operação.
-
-<p>
-  <a href="https://api.whatsapp.com/send/?phone=5561996786682&text=Ol%C3%A1%21+Gostaria+de+agendar+uma+conversa+sobre+a+estrutura%C3%A7%C3%A3o+digital+da+minha+empresa.&type=phone_number&app_absent=0"><strong>Falar com a Veredale</strong></a>
-</p>
-
-<sub>Os projetos de clientes e o código dos produtos são privados. Para solicitar acesso, entre em contato com a equipe.</sub>
+<sub>O código é privado. Para pedir acesso, fale com a equipe.</sub>
